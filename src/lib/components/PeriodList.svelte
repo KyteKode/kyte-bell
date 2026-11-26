@@ -1,9 +1,9 @@
 <script lang="ts">
-    import PeriodDataDisplay from "$lib/components/PeriodDataDisplay.svelte";
-    import Button from "$lib/components/Button.svelte";
+    import PeriodDataDisplay from "#lib/components/PeriodDataDisplay.svelte";
+    import Button from "#lib/components/Button.svelte";
 
     import { Plus } from "svelte-hero-icons";
-    import globals from "$lib/globals.svelte";
+    import globals from "#lib/globals.svelte.ts";
 
     interface Props {
         createNewPeriod: () => void,

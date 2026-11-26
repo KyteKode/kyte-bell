@@ -1,10 +1,10 @@
 <script lang="ts">
-    import TimeInput from "$lib/components/TimeInput.svelte";
-    import Button from "$lib/components/Button.svelte";
+    import TimeInput from "#lib/components/TimeInput.svelte";
+    import Button from "#lib/components/Button.svelte";
 
-    import type PeriodData from "$lib/period.svelte";
+    import type PeriodData from "#lib/period.svelte.ts";
     import type { Snippet } from "svelte";
-    import globals from "$lib/globals.svelte";
+    import globals from "#lib/globals.svelte.ts";
     import { XMark, Plus, Trash, Minus } from "svelte-hero-icons";
 
     interface Props {

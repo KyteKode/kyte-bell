@@ -1,8 +1,8 @@
 <script lang="ts">
-    import CriterionInput from "$lib/components/CriterionInput.svelte";
-    import Button from "$lib/components/Button.svelte";
+    import CriterionInput from "#lib/components/CriterionInput.svelte";
+    import Button from "#lib/components/Button.svelte";
 
-    import type Preset from "$lib/preset.svelte";
+    import type Preset from "#lib/preset.svelte.ts";
     import type { Snippet } from "svelte";
     import { Plus, XMark, Minus } from "svelte-hero-icons";
 

@@ -1,19 +1,19 @@
 <script lang="ts">
-    import Button from "$lib/components/Button.svelte";
-    import PeriodList from "$lib/components/PeriodList.svelte";
+    import Button from "#lib/components/Button.svelte";
+    import PeriodList from "#lib/components/PeriodList.svelte";
 
-    import ExportDataModal from "$lib/components/ExportDataModal.svelte";
-    import ImportDataModal from "$lib/components/ImportDataModal.svelte";
+    import ExportDataModal from "#lib/components/ExportDataModal.svelte";
+    import ImportDataModal from "#lib/components/ImportDataModal.svelte";
 
-    import NewPresetModal from "$lib/components/NewPresetModal.svelte";
-    import EditPresetModal from "$lib/components/EditPresetModal.svelte";
+    import NewPresetModal from "#lib/components/NewPresetModal.svelte";
+    import EditPresetModal from "#lib/components/EditPresetModal.svelte";
 
-    import NewPeriodModal from "$lib/components/NewPeriodModal.svelte";
-    import EditPeriodModal from "$lib/components/EditPeriodModal.svelte";
+    import NewPeriodModal from "#lib/components/NewPeriodModal.svelte";
+    import EditPeriodModal from "#lib/components/EditPeriodModal.svelte";
     import { ArrowDownTray, ArrowUpTray, Pencil, Plus } from "svelte-hero-icons";
 
-    import globals from "$lib/globals.svelte";
-    import { lsAvailable } from "$lib/lsUpdater";
+    import globals from "#lib/globals.svelte.ts";
+    import { lsAvailable } from "#lib/lsUpdater.ts";
 
 
 

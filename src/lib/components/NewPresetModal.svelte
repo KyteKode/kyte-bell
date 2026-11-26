@@ -1,10 +1,10 @@
 <script lang="ts">
-    import ModalBlur from "$lib/components/ModalBlur.svelte";
-    import Button, { type Color } from "$lib/components/Button.svelte";
-    import PresetModal from "$lib/components/PresetModal.svelte";
+    import ModalBlur from "#lib/components/ModalBlur.svelte";
+    import Button, { type Color } from "#lib/components/Button.svelte";
+    import PresetModal from "#lib/components/PresetModal.svelte";
 
-    import Preset from "$lib/preset.svelte";
-    import globals from "$lib/globals.svelte";
+    import Preset from "#lib/preset.svelte.ts";
+    import globals from "#lib/globals.svelte.ts";
 
     import {Plus, XMark} from "svelte-hero-icons";
     import type { IconSource } from "@steeze-ui/heroicons";

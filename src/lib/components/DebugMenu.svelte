@@ -1,10 +1,10 @@
 <script lang="ts">
-    import Button from "$lib/components/Button.svelte";
+    import Button from "#lib/components/Button.svelte";
 
-    import globals from "$lib/globals.svelte";
+    import globals from "#lib/globals.svelte.ts";
 
     import { shortcut } from "@svelte-put/shortcut";
-    import * as dev from "$lib/dev.svelte";
+    import * as dev from "#lib/dev.svelte.ts";
     import { ExclamationTriangle } from "svelte-hero-icons";
 </script>
 

@@ -1,4 +1,4 @@
-import type { ZTime } from "$lib/storageSchemas";
+import type { ZTime } from "#lib/storageSchemas.ts";
 
 export default class Time {
     valid: boolean = $derived(

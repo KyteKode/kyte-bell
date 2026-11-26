@@ -1,5 +1,5 @@
-import Time from "$lib/time.svelte";
-import globals from "$lib/globals.svelte";
+import Time from "#lib/time.svelte.ts";
+import globals from "#lib/globals.svelte.ts";
 
 export enum CurrentPeriodResult {
     Some,

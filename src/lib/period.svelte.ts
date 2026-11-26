@@ -1,6 +1,6 @@
-import Time from "$lib/time.svelte";
-import globals from "$lib/globals.svelte";
-import type { ZPeriod } from "$lib/storageSchemas";
+import Time from "#lib/time.svelte.ts";
+import globals from "#lib/globals.svelte.ts";
+import type { ZPeriod } from "#lib/storageSchemas.ts";
 
 export class PeriodValidData {
     startValid: boolean = $state(false);

@@ -1,6 +1,6 @@
 <script lang="ts">
-    import PeriodData from "$lib/period.svelte";
-    import type Time from "$lib/time.svelte";
+    import PeriodData from "#lib/period.svelte.ts";
+    import type Time from "#lib/time.svelte.ts";
 
     interface Props {
         data: PeriodData,

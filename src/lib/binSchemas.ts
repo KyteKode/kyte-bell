@@ -1,6 +1,6 @@
-import * as s from "$lib/storageSchemas";
-import * as b from "$lib/binPrimitive";
-import { AMPM } from "$lib/time.svelte";
+import * as s from "#lib/storageSchemas.ts";
+import * as b from "#lib/binPrimitive.ts";
+import { AMPM } from "#lib/time.svelte.ts";
 import { Base91 } from "@hpcc-js/wasm-base91";
 import { Zstd } from "@hpcc-js/wasm-zstd";
 

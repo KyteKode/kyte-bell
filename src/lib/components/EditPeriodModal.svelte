@@ -1,10 +1,10 @@
 <script lang="ts">
-    import ModalBlur from "$lib/components/ModalBlur.svelte";
-    import PeriodModal from "$lib/components/PeriodModal.svelte";
-    import Button, { type Color } from "$lib/components/Button.svelte";
+    import ModalBlur from "#lib/components/ModalBlur.svelte";
+    import PeriodModal from "#lib/components/PeriodModal.svelte";
+    import Button, { type Color } from "#lib/components/Button.svelte";
 
-    import PeriodData from "$lib/period.svelte";
-    import globals from "$lib/globals.svelte";
+    import PeriodData from "#lib/period.svelte.ts";
+    import globals from "#lib/globals.svelte.ts";
 
     import {Pencil, Trash, XMark} from "svelte-hero-icons";
     import type { IconSource } from "@steeze-ui/heroicons";

@@ -1,8 +1,8 @@
 // i would use typed-local-storage, but it wasnt working for some reason ;-;
 
-import * as s from "$lib/storageSchemas";
+import * as s from "#lib/storageSchemas.ts";
 
-import {browser} from "$app/environment";
+import { browser } from "$app/env";
 
 export enum StoreType {
     NoStore,

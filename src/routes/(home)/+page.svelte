@@ -3,8 +3,8 @@
     import NextPeriodCard from "./NextPeriodCard.svelte";
     import PreviewPeriodCard from "./PreviewPeriodCard.svelte";
 
-    import Time from "$lib/time.svelte";
-    import globals from "$lib/globals.svelte";
+    import Time from "#lib/time.svelte.ts";
+    import globals from "#lib/globals.svelte.ts";
 
     import getShownPeriodInfo from "./shownPeriodInfo.ts";
 
@@ -51,7 +51,7 @@
 
             <div class="flex justify-center items-center">
                 {#if info.previous != null}
-                    <PreviewPeriodCard data={globals.periods[info.next]} now={now} position="next" />
+                    <PreviewPeriodCard data={globals.periods[info.previous]} now={now} position="next" />
                 {/if}
             </div>
         </div>

@@ -1,5 +1,5 @@
-import Time from "$lib/time.svelte.js";
-import globals from "$lib/globals.svelte.js";
+import Time from "#lib/time.svelte.js";
+import globals from "#lib/globals.svelte.js";
 
 export type ShownPeriodInfo = {
     state: "inClass" | "between",

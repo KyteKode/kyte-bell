@@ -1,7 +1,7 @@
-import PeriodData from "$lib/period.svelte";
-import globals from "$lib/globals.svelte";
+import PeriodData from "#lib/period.svelte.ts";
+import globals from "#lib/globals.svelte.ts";
 
-import type { ZPreset } from "$lib/storageSchemas";
+import type { ZPreset } from "#lib/storageSchemas.ts";
 
 export type PresetCriterion =
     { kind: "dayOfWeek", day: number } |

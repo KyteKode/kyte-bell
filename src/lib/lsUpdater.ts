@@ -1,6 +1,6 @@
-import Store, { StoreType } from "$lib/lsHandler";
-import globals from "$lib/globals.svelte";
-import Preset from "$lib/preset.svelte";
+import Store, { StoreType } from "#lib/lsHandler.ts";
+import globals from "#lib/globals.svelte.ts";
+import Preset from "#lib/preset.svelte.ts";
 
 const store = new Store();
 export const lsAvailable = store.storeType == StoreType.LocalStore;

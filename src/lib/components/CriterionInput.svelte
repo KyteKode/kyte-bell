@@ -1,5 +1,5 @@
 <script lang="ts">
-    import type { PresetCriterion } from "$lib/preset.svelte";
+    import type { PresetCriterion } from "#lib/preset.svelte.ts";
 
     interface Props {
         criterion: PresetCriterion,

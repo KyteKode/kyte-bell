@@ -1,15 +1,9 @@
-import PeriodData from "$lib/period.svelte";
-import { getPresets, getDefaultPreset, updateLS } from "$lib/lsUpdater";
-import Preset from "$lib/preset.svelte";
+import PeriodData from "#lib/period.svelte.ts";
+import { getPresets, getDefaultPreset, updateLS } from "#lib/lsUpdater.ts";
+import Preset from "#lib/preset.svelte.ts";
+import { browser } from "$app/env";
 
-import { browser } from "$app/environment";
-
-
-
-let _presets: Preset[] = $state([
-    new Preset("Classes", [], [])
-]);
-
+let _presets: Preset[] = $state([new Preset("Classes", [], [])]);
 let _manualPreset: number | null = $state(null);
 let _defaultPreset: number = 0;
 
@@ -88,8 +82,13 @@ const globals = {
         updateLS();
     },
 
-    get currentPreset() { return _currentPreset; },
-    set currentPreset(v: number) { _manualPreset = v },
+    get currentPreset() {
+        return _currentPreset;
+    },
+
+    set currentPreset(v: number) {
+        _manualPreset = v;
+    },
 
     set defaultPreset(v: number) {
         _defaultPreset = v;
@@ -98,10 +97,14 @@ const globals = {
     get defaultPreset() { return _defaultPreset; },
 
 
+    get devCurrentPeriod() {
+        return _devCurrentPeriods;
+    },
 
-    get devCurrentPeriod() { return _devCurrentPeriods; },
-    set devCurrentPeriod(v: number | null) { _devCurrentPeriods = v; }
-}
+    set devCurrentPeriod(v: number | null) {
+        _devCurrentPeriods = v;
+    }
+};
 
 function sortPeriods() {
     _periods.sort((a, b) => a.start.toMinutes() - b.start.toMinutes());

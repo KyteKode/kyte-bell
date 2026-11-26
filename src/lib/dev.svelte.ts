@@ -1,9 +1,9 @@
-import Store from "$lib/lsHandler";
-import globals from  "$lib/globals.svelte";
-import { decodeBin } from "$lib/binSchemas";
+import Store from "#lib/lsHandler.ts";
+import globals from  "#lib/globals.svelte.ts";
+import { decodeBin } from "#lib/binSchemas.ts";
 
-import debugJSON from "$lib/assets/debug_json.json";
-import debugBase91 from "$lib/assets/debug_base91.txt?raw";
+import debugJSON from "#lib/assets/debug_json.json";
+import debugBase91 from "#lib/assets/debug_base91.txt?raw";
 
 const store = new Store();
 

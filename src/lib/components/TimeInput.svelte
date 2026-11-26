@@ -1,5 +1,5 @@
 <script lang="ts">
-    import { AMPM } from "$lib/time.svelte";
+    import { AMPM } from "#lib/time.svelte.ts";
 
     let { value = $bindable() } = $props();
 </script>

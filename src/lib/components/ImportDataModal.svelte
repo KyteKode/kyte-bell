@@ -1,12 +1,12 @@
 <script lang="ts">
     import { ClipboardDocumentList, Check, XMark } from "svelte-hero-icons";
-    import ModalBlur from "$lib/components/ModalBlur.svelte";
-    import Button from "$lib/components/Button.svelte";
+    import ModalBlur from "#lib/components/ModalBlur.svelte";
+    import Button from "#lib/components/Button.svelte";
 
-    import Store from "$lib/lsHandler";
-    import { ZStoredData } from "$lib/storageSchemas";
-    import { decodeBin } from "$lib/binSchemas";
-    import { type Option, none, some } from "$lib/option";
+    import Store from "#lib/lsHandler.ts";
+    import { ZStoredData } from "#lib/storageSchemas.ts";
+    import { decodeBin } from "#lib/binSchemas.ts";
+    import { type Option, none, some } from "#lib/option.ts";
 
     let show = $state(false);
 

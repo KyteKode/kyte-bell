@@ -1,10 +1,10 @@
 <script lang="ts">
     import { ClipboardDocumentList, Check, XMark } from "svelte-hero-icons";
-    import ModalBlur from "$lib/components/ModalBlur.svelte";
+    import ModalBlur from "#lib/components/ModalBlur.svelte";
 
-    import Store from "$lib/lsHandler";
-    import { encodeBin } from "$lib/binSchemas"
-    import Button from "$lib/components/Button.svelte";
+    import Store from "#lib/lsHandler.ts";
+    import { encodeBin } from "#lib/binSchemas.ts"
+    import Button from "#lib/components/Button.svelte";
 
     let show = $state(false);
 

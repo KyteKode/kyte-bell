@@ -1,4 +1,4 @@
-import { AMPM } from "$lib/time.svelte";
+import { AMPM } from "#lib/time.svelte.ts";
 
 import * as z from "zod";
 
